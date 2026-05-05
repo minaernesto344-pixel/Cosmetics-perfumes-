@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Shop Products</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<div class="products">
+
+<div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Matte Lipstick</h3>
+    <p>₱299</p>
+    <button onclick="addToCart('Matte Lipstick', 299)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Floral Perfume</h3>
+    <p>₱799</p>
+    <button onclick="addToCart('Floral Perfume', 799)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Foundation</h3>
+    <p>₱499</p>
+    <button onclick="addToCart('Foundation', 499)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Woody Perfume</h3>
+    <p>₱999</p>
+    <button onclick="addToCart('Woody Perfume', 999)">Add to Cart</button>
+</div>
+
+</div>
+
+<br>
+<button onclick="viewCart()">🛒 View Cart</button>
+<button onclick="clearCart()">Clear Cart</button>
+
+</div>
+
+<footer>
+    <p>© 2026 LuxeBloom</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
